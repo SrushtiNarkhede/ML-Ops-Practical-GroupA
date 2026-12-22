@@ -2,7 +2,7 @@
 Student Performance Prediction (ML-Ops )
 
 ##Project Goals
-Build a machine learning pipeline to predict a student's final exam score based on weekly study hours, class attendance, and prvious exam scores.
+Build a machine learning pipeline to predict a student's final exam score based on weekly study hours, class attendance, and prvious exam score.
 
 ## Dataset Overview
 - **File:** `dataset.csv`
